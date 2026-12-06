@@ -1,0 +1,9 @@
+<div aria-hidden="true" class="flow-route flow-route-{{ .direction }}">
+  <svg class="flow-tracks" viewBox="0 0 600 100" preserveAspectRatio="none">
+    {{ range $port := slice 100 300 500 }}
+      {{ if eq $.direction "in" }}<path d="M{{ $port }} 0 L300 100"/>
+      {{ else }}<path d="M300 0 L{{ $port }} 100"/>{{ end }}
+    {{ end }}
+  </svg>
+  {{ range .items }}<span class="flow-token">{{ partial "index/flow-icon.html" .icon }}{{ if eq $.direction "out" }}<i></i>{{ end }}</span>{{ end }}
+</div>

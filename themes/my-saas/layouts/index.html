@@ -3,7 +3,7 @@
   {{/* 1. Hero — what it does, and the persona that makes it work */}}
   {{ partial "index/hero.html" . }}
 
-  {{ partial "index/lead-gen-banner.html" . }}
+  {{ if not .Params.ideaFlow }}{{ partial "index/lead-gen-banner.html" . }}{{ end }}
 
   {{/* 2. Several personas — one business, several kinds of reader */}}
   {{ partial "index/persona-grid.html" (dict "data" .Params.personas "context" .) }}
@@ -11,11 +11,20 @@
   {{/* 3. One persona, six angles — the USP, shown rather than argued */}}
   {{ partial "index/angle-carousel.html" (dict "data" .Params.angles "context" .) }}
 
+  {{ with .Params.ideaFlow }}
+    {{ partial "index/agency-demo.html" . }}
+  {{ end }}
+  {{ with .Params.sourceCards }}
+    {{ partial "index/feature-cards.html" . }}
+  {{ end }}
+
   {{/* 4. The calendar — delivers on "never forget to post" */}}
   {{ partial "index/showcase.html" (dict "data" .Params.calendar "context" .) }}
 
   {{/* 5. Evidence — cited research standing in for customer results */}}
   {{ partial "index/evidence.html" (dict "data" .Params.evidence "context" .) }}
+
+  {{ if .Params.ideaFlow }}{{ partial "index/lead-gen-banner.html" . }}{{ end }}
 
   {{/* 6. Three fields that do the work — prove the mechanism */}}
   {{ if .Params.features }}
@@ -51,7 +60,17 @@
   {{ end }}
 
 
+  {{ if .Params.ideaFlow }}
+    {{ partial "index/agency-home.html" . }}
+  {{ end }}
   {{ partial "json-ld-website.html" . }}
+{{ end }}
+
+{{ define "styles" }}
+  {{ if .Params.ideaFlow }}
+    {{ $style := resources.Get "css/idea-flow.css" | minify | fingerprint }}
+    <link rel="stylesheet" href="{{ $style.RelPermalink }}">
+  {{ end }}
 {{ end }}
 
 {{ define "scripts" }}

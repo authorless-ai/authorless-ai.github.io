@@ -1,0 +1,42 @@
+<section data-idea-flow class="bg-[#f7f7ff] dark:bg-gray-900 border-y border-primary-100 dark:border-gray-700" aria-labelledby="idea-flow-title">
+  <div class="py-8 px-4 mx-auto max-w-screen-xl sm:py-16 lg:px-6">
+    <header class="mx-auto max-w-screen-md mb-8 text-center">
+      <h2 id="idea-flow-title" class="mb-4 text-4xl tracking-tight font-extrabold text-gray-900 dark:text-white">{{ .title }}</h2>
+      <p class="text-gray-500 dark:text-gray-400 sm:text-xl">{{ .description }}</p>
+    </header>
+    <div class="flow-demo max-w-4xl mx-auto text-gray-900 dark:text-white">
+      <div class="flow-diagram">
+        <ul class="flow-columns">
+          {{ range .sources }}
+          <li class="flow-source rounded-xl border border-primary-100 bg-white dark:bg-gray-800 dark:border-gray-700">
+            {{ partial "index/flow-icon.html" .icon }}
+            <strong>{{ .title }}</strong>
+          </li>
+          {{ end }}
+        </ul>
+        {{ partial "index/flow-lines.html" (dict "direction" "in" "items" .sources) }}
+        <div class="flow-ideas mx-auto rounded-2xl bg-white dark:bg-gray-800 border-2 border-primary-500 shadow-lg">
+          <fieldset>
+            <legend class="font-bold">Choose the ideas you want to use</legend>
+            {{ range $i, $idea := .ideas }}
+            <label class="flow-choice">
+              <input type="checkbox" data-idea="{{ $i }}" {{ if .selected }}checked{{ end }}>
+              {{ .title }}
+            </label>
+            {{ end }}
+          </fieldset>
+        </div>
+        {{ partial "index/flow-lines.html" (dict "direction" "out" "items" .channels) }}
+        <ul class="flow-columns">
+          {{ range .channels }}
+          <li class="flow-queue">
+            <h3 class="font-bold">{{ partial "index/flow-icon.html" .icon }}{{ .title }}</h3>
+            <ul>{{ range $i, $draft := .drafts }}<li data-draft="{{ $i }}" class="flow-draft rounded-lg bg-white dark:bg-gray-800 border border-primary-100 dark:border-gray-700">{{ . }}</li>{{ end }}</ul>
+          </li>
+          {{ end }}
+        </ul>
+        <p class="flow-empty">Choose an idea to see its posts.</p>
+      </div>
+    </div>
+  </div>
+</section>

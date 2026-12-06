@@ -1,103 +1,71 @@
 ---
-title: "Say the right thing to every audience your clients serve"
-superTitle: "Audience-driven marketing for small agencies"
-description: "Bazam helps small agencies write, schedule and publish content that speaks to each of their clients' audiences."
-
-heroDescription:
-  - "Every client sells to more than one kind of person. Bazam's **detailed buyer profiles** let you **write, schedule and publish** the right message for each of them to increase engagement."
-
-# todo - add links to pages for influencers, charities, etc. and other 
-#   people who don't 'sell'. On those pages don't talk about buyer profiles
+title: "AI marketing worth sharing"
+description: "Capture post ideas from videos, case studies, web pages and client conversations. Turn one insight into a series of posts in your client’s voice."
 
 heroExplainer:
   mp4: "/videos/bazam-explainer.mp4"
   poster: "/images/bazam-explainer-poster.jpg"
-  label: "Watch how it works (54s)"
-  alt: "Explainer video: Bazam learns your business and your customers, then writes and schedules the right posts for each of them"
+  label: "Watch the Bazam explainer (54s)"
+  alt: "Video overview of Bazam’s audience profiles and content workflow"
 
-# ---------------------------------------------------------------------------
-# 2. More than one kind of reader
-# ---------------------------------------------------------------------------
-personas:
-  title: "Every client has more than one kind of buyer"
-  description:
-    - |
-      **Example: a hotel client**
+superTitle: "Meaningful AI marketing for busy agencies"
+heroDescription:
+  - "**Turn your client's knowledge into endless posts across their channels.**"
+  - "Save a client’s case study, a YouTube video or a note from a call. Your Bazam agent helps you find ideas their audience will care about and writes the posts in your client’s voice."
+  - "**Queue a month of meaningful content in one sitting.**"
 
-      * A corporate organiser cares about the conference facilities.
-      * A couple booking a weekend away cares about room service.
-    - "Bazam calls this [audience-driven marketing](/audience-driven-marketing/): understand exactly who's reading, and let that guide every message to increase conversions."
-  title_image: "/images/persona-list.png"
-  title_image_alt: "List of audience personas in Bazam"
-  personas:
-    - badge: "Corporate buyer"
-      name: "James"
-      role: "Books offsite meetings for teams of 20 to 100"
-      icon: "male_1"
-      sample: "A boardroom that seats forty, fast wifi in every room, and a pool & sauna for downtime."
-    - badge: "Romantic getaway"
-      name: "Jo"
-      role: "Booking a weekend away for two, no kids for once"
-      icon: "female_1"
-      sample: "Late checkout, dinner for two included, and a private hot tub."
-  footer: "Bazam makes it a breeze to say the right things to every audience your clients serve"
+ideaFlow:
+  title: "Turn your unique insights into a month of content"
+  description: "Quickly capture your unique views, then write and schedule posts across all your channels. You'll always have something meaningful to say."
+  sources:
+    - title: "YouTube video"
+      icon: youtube
+    - title: "Case study"
+      icon: folder
+    - title: "Web page"
+      icon: web
+  ideas:
+    - title: "Answer a customer’s question"
+      selected: true
+    - title: "Show how the client got a result"
+      selected: true
+    - title: "Explain a service"
+  channels:
+    - title: "LinkedIn"
+      icon: linkedin
+      drafts: ["Q&A post", "Case study post", "Service explainer post"]
+    - title: "Instagram"
+      icon: instagram
+      drafts: ["Q&A carousel", "Before & after carousel", "How it works carousel"]
+    - title: "TikTok"
+      icon: tiktok
+      drafts: ["Quick answer script", "Project walkthrough script", "Service demo script"]
 
-# ---------------------------------------------------------------------------
-# 3. One persona, six angles
-# ---------------------------------------------------------------------------
-angles:
-  title: "It's not just what you say, but how you say it"
-  description: "The same audience needs different messages at different times. Bazam makes it easy to experiment to find what works."
-  brief: "New: the Weekend Away package. Dinner for two, late checkout, and a private hot tub."
-  brand: "Millbrook Hotel"
-  persona:
-    name: "Jo"
-    role: "Booking a weekend away for two, no kids for once"
-    icon: "female_1"
-    traits:
-      - label: "What she's looking for"
-        value: "A weekend that feels different from home: nothing to plan, nothing to cook."
-      - label: "What she's checking for"
-        value: "Room service, and whether the hot tub is private or shared."
-      - label: "How she decides"
-        value: "Compares two or three hotels side by side, books whichever answers those questions first."
-    footnote: "Three things from Jo's buyer profile."
-  slides:
-    - angle: "Aspiration"
-      copy: "Two nights, no plans, and a hot tub that's all yours. This is what switching off looks like."
-      note: "Sells the feeling, not the room, because that's what she's booking."
-    - angle: "Scarcity"
-      copy: "Only six rooms have the private hot tub, and weekends book up fast. Dinner for two and late checkout are both included - just book and relax."
-      note: "A real limit, for the reader who decides quickly once something is close to selling out."
-    - angle: "Social proof"
-      copy: "Booked solid every weekend since March. Try our hot tub suite and find out why for yourself."
-      note: "Other couples already chose it, which carries more weight than any description of the room."
-    - angle: "Practical"
-      copy: "Book and relax. With dinner reserved, late checkout confirmed, and the hot tub suite waiting for you, all you need to do is arrive."
-      note: "Removes the planning she's trying to get away from in the first place."
-    - angle: "Curiosity"
-      copy: "Find out for yourself why our restaurant is rated 4.8 stars by other guests."
-      note: "Build curiosity, for the reader who scrolls past anything that reads like an ad."
-    - angle: "Your own words"
-      copy: "Need some 'you' time? Recharge in our spa and experience our award-winning restaurant for a weekend you'll remember."
-      note: "Use a custom angle, e.g. “weekend without the kids”, and Bazam writes to that."
-  footer: "Same hotel, same offer, same brand voice. Pick the angle, or type your own, and Bazam writes it, schedules it and posts it."
+sourceCards:
+  title: "Where do next month’s ideas come from?"
+  description: "When a client says they have nothing new to announce, there’s usually plenty to work with."
+  cards:
+    - title: "The work they’ve already done"
+      icon: edit
+      description: "Give your Bazam agent a case study, a service page or last year’s webinar. Ask what a prospective customer could learn from it. Save the angles you like and come back to the others next month."
+    - title: "What they know firsthand"
+      icon: users
+      description: "Bring your notes from the client call, or ask your Bazam agent to interview you. A question about a recent job can turn up the small detail you’d never think to put in a brief."
+    - title: "What their customers are reading"
+      icon: star
+      description: "Share a news story, an industry report or a YouTube video with a transcript. Ask what it means for this client’s customers and where the client’s own experience adds something."
 
-# ---------------------------------------------------------------------------
-# 4. The calendar
-# ---------------------------------------------------------------------------
 calendar:
   title: "Write it Monday. Post all month."
-  description: "Queue a month of content across six platforms and a dozen languages."
   video: "/videos/calendar.mp4"
-  image_alt: "The content calendar, showing a month of posts scheduled across platforms"
+  image_alt: "Bazam calendar recording showing an agency’s social posts with channel icons and posting times"
   points:
     - title: "Drag, drop, done"
       description: "Put content on the calendar as you create it, then drag and drop to adjust the plan whenever you need."
-    - title: "Six platforms, one queue"
-      description: "Each one gets the version built for it, with the copy, tone and aspect ratio already adapted. No exporting, no reformatting, no logging in six times."
+    - title: "One calendar for the whole client"
+      description: "Pick a date or use the next posting slot for each channel. Open the calendar to see what’s going out and where there’s still a gap."
     - title: "Nothing goes live without a yes"
-      description: "Turn approvals on and everything waits for sign-off. Clients can review and approve in their own portal, without ever seeing your password."
+      description: "Turn approvals on and everything waits for sign-off. Clients can review and approve posts before publishing."
   logos:
     title: "Schedules & publishes to"
     items:
@@ -113,176 +81,96 @@ calendar:
         # icon: "linkedin"
       - name: "WordPress"
         icon: "wordpress"
-  footer: "Publishing consistently is what makes content marketing work, and it's the first thing to slip when you get busy. Let us handle it."
+  footer: "Publishing consistently gets results but is difficult when you get busy. We help you stay on-track."
 
-# ---------------------------------------------------------------------------
-# 5. Evidence
-# ---------------------------------------------------------------------------
-evidence:
-  title: "Better words beat better targeting, five to one."
-  description: "Everyone worries about reach. But the words are where the value is. Better words, more engagement, more reach."
-  stats:
-    - figure: "47%"
-      against: "vs 9% for targeting"
-      title: "Creative drives 47% of sales lift. Targeting drives 9%."
-      description: "Nielsen broke down what moved the numbers across roughly 500 campaigns. Creative came top at 47%, rising to <b>56% in digital</b>. Your fastest win is a sharper message to the people you already reach."
-      source: "Nielsen Catalina Solutions, 2017"
-    - figure: "106,000"
-      against: "people, across 88 studies"
-      title: "The more you know about the reader, the harder the message works."
-      description: "88 studies, 106,243 people. Tailored messages beat generic ones every time, and the gap widened the more the writer knew. <b>Every point you fill in makes your content work harder.</b>"
-      source: "Krebs, Prochaska & Rossi, 2010"
-  footer: "Bazam's detailed thirty-point buyer profiles let it write posts your clients' audiences actually _want_ to read."
 
-# ---------------------------------------------------------------------------
-# 6. Three fields, and per-angle generation
-# ---------------------------------------------------------------------------
 features:
-  - title: "People buy on emotion. Bazam can find which one."
-    image: "/images/persona.png"
-    image_alt: "A populated 30-point buyer profile in Bazam"
+  - title: "Keep every client’s work organised"
+    image: "/images/projects.png"
+    image_alt: "Separate client projects in the Bazam agency workspace"
     description:
-      - "Nobody buys a feature list. They buy to gain, or to stop losing. Hit the right emotion and you get up to 50% more purchases from the same offer."
+      - "Keep each client’s source material, drafts and calendar in their own project. Your Bazam agent writes in their saved voice for their audiences."
     points:
-      - title: "One emotion, more sales"
-        description: "Every customer has a main reason they buy. Write for that and more of them buy."
-      - title: "The same offer, two ways"
-        description: '"Only two places left this month" sells to one customer. "Your best quarter yet" sells to the next.'
-      - title: "Easy, endless content angles"
-        description: "Choose target emotions, motivations and more.  Bazam writes the whole campaign around them, on every platform."
-    footer:
-      - "Talk to your audience's emotions and they'll love you forever."
-    source: "Field experiments across 3.5 million people. Matz, Kosinski, Nave & Stillwell, PNAS, 2017."
+      - title: "A shared brief"
+        description: "Everyone on the account can work from the same product facts and brand guidance."
+      - title: "Client review"
+        description: "Send work for sign-off when the client needs to approve it."
+featureList:
+  title: "From first idea to published campaign"
+  description: "Keep the work in the client’s project from the first interview through to the results."
+  features:
+    - title: "Write and repurpose"
+      iconColor: primary
+      icon: edit
+      points:
+        - description: "Keep the ideas you like and draft them for the channels you choose."
+        - description: "Turn articles into social posts, adapt a draft for another channel or write a script for someone to film."
+        - description: "Translate a post and review the language version separately."
+    - title: "Schedule and publish"
+      iconColor: primary
+      icon: upload
+      points:
+        - description: "Share a calendar with the team and set regular posting slots per channel."
+        - description: "Route drafts through client approval where needed."
+        - description: "Publish to connected channels and check the status of each post."
+    - title: "See what worked"
+      iconColor: primary
+      icon: chart
+      points:
+        - description: "See how posts performed by campaign and channel."
+        - description: "Ask your Bazam agent about results when you plan the next batch."
+        - description: "Go back to the source of a successful post and try another angle."
 
-  - title: "Every format you create, from the same buyer profile."
-    image: "/images/campaign-options.png"
-    image_alt: "Choosing an audience and an angle before generating a campaign"
-    description:
-      - "Your buyer profile sits behind every format too, so a blog post, a launch campaign and a case study all speak to the reader you picked for that client."
-    points:
-      - title: "Pick the audience, pick the angle"
-        description: "Same product, same brand voice. A time-saving hook for one audience, a risk-and-compliance hook for the next."
-      - title: "Every format, from the same profile"
-        description: "30+ content types, from blog posts and social campaigns to case studies, how-tos, listicles and comparison pieces, all written to the audience you selected."
-      - title: "Different, not inconsistent"
-        description: "Your brand voice and knowledge base apply to every piece, so your posts change while your brand never does."
-    footer:
-      - "Build each client's buyer profiles once. Everything downstream inherits them."
-
-  - title: "It knows your client's side of the conversation too."
-    image: "/images/analyse-voice.png"
-    image_alt: "Company, brand and offering profiles in Bazam"
-    description:
-      - "A buyer profile tells Bazam who's reading. Your client's company, brand and offering profiles tell it what it's talking about. Both halves of the brief, so the content is accurate about them as well as aimed at their audience."
-    points:
-      - title: "Company, brand, offering"
-        description: "Model each client once: what they do, how they are positioned, what they sell. Keep every client's offerings, voice and audiences separate."
-      - title: "Built from your website"
-        description: "Point Bazam at your site and it pulls out your positioning, your offerings, and your likely audiences, then fills the profiles in for you."
-      - title: "Your facts, not the AI's"
-        description: "Add docs, URLs and product detail to the knowledge base and the specifics in your content come from what's true."
-    footer:
-      - "So your content names your product, your positioning and your proof, instead of guessing."
-
-# ---------------------------------------------------------------------------
-# 9. How it works
-# ---------------------------------------------------------------------------
 introFeatures:
   - step: "1"
-    title: "Point us at your client's website"
-    description: "Bazam reads their business, brand and offerings, then comes back with <b>the audiences they're selling to</b>."
+    title: "Save something worth sharing"
+    description: "Drop in a link, upload a case study or paste a note from a client call."
   - step: "2"
-    title: "Check what it came up with"
-    description: "Each buyer arrives as a detailed profile: their drivers, motivations, values, buying behaviour, and tone. <b>Tweak to taste</b> with your client and it is theirs for good."
+    title: "Pick your ideas"
+    description: "Ask your Bazam agent what you could make from the source. Keep the angles you want to use."
   - step: "3"
-    title: "Generate, schedule, publish"
-    description: "That's the setup finished. <b>From then on it's pick an audience, pick an angle, run a wizard</b>, and Bazam schedules and publishes it while you get on with something else."
+    title: "Make your first series"
+    description: "Turn each idea you’ve picked into posts for your channels, then queue them on the calendar."
 
-
-# ---------------------------------------------------------------------------
-# 10. Who it's for
-# ---------------------------------------------------------------------------
 featureCards:
-  title: "Built for small agencies writing to several audiences"
-  description: "Create content each client's buyers care about, without adding hours to every campaign."
+  title: "One team, several client calendars"
+  description: "Keep the ideas and source material handy for whoever writes the next batch."
   cards:
     - title: "Content agencies"
       icon: star
-      description: "Several client calendars, several audiences per client, and no time to build buyer profiles from scratch. Set them up once and generate against them for good."
+      description: "Turn interviews, client research and case studies into a bank of ideas your writers can draw on between briefs."
     - title: "Social media agencies"
       icon: users
-      description: "One team covering every channel and every market. Shared buyer profiles mean every post speaks to the same reader, whoever happens to be drafting."
+      description: "Plan the week’s posts together. Give each channel its own version and send the client one calendar to review."
     - title: "Brand & creative agencies"
       icon: briefcase
-      description: "Turn the audience research you already do into a working system: every client profile, brand voice and fact stays available to every campaign."
+      description: "Reuse client research, workshop notes and approved brand material in the next campaign."
     - title: "Fractional marketing teams"
       icon: bullhorn
       description: "Be the marketing department for several businesses at once. Separate projects keep each client's audiences, voice and knowledge apart, and clients sign off in their own portal."
 
-# ---------------------------------------------------------------------------
-# 11. Comparison
-# ---------------------------------------------------------------------------
-comparisonGrid: "comparison_generic"
 
-# ---------------------------------------------------------------------------
-# 12. Objections
-# ---------------------------------------------------------------------------
 faq:
-  - q: "What is audience-driven marketing?"
+  - q: "What if my client has nothing new to announce?"
     a:
-      - "Most marketing starts from the message: decide what you want to say, then send it everywhere. Audience-driven marketing starts from the reader instead: build a real model of who they are, and let that decide the words, the angle and the offer."
-      - "Bazam works this way by default. Every audience gets a detailed profile before a single word gets written, and every piece of content, on every platform, is generated from it."
-      - "Read more about how [audience-driven marketing](/audience-driven-marketing/) becomes a learning loop: every campaign tests a message, and the result improves the next brief."
-
-  - q: "What if my client's audience isn't made up of 'buyers'?"
+      - "Ask what customers have been calling about, revisit an old case study or bring a news story that affects their business. Your Bazam agent can interview you or suggest ideas from the source you choose."
+  - q: "Can I keep a source for later?"
     a:
-      - "The label is just a shortcut. A buyer profile describes anyone your client writes to: the people who open their emails, scroll past their posts, or decide whether to follow them. A charity has donors and volunteers. A creator has fans. A restaurant has regulars. The profile works the same way for all of them."
-      - "Marketers call these personas. Whatever you call them, the questions inside are the same: what does this person care about, what puts them off, what kind of language do they take seriously? Fill those in and your content gets written for that person instead of nobody in particular."
-
-  - q: "Isn't this just ChatGPT/Claude with extra steps?"
+      - "Yes. Save it to the client’s source library so the team can use it again when planning the next batch."
+  - q: "Will we end up posting the same thing everywhere?"
     a:
-      - "No. ChatGPT gives you a draft in a chat window and stops there. It won't schedule anything, won't publish to Facebook, Instagram, TikTok, X, LinkedIn or WordPress, won't route work through approvals, won't reformat one brief into a version per platform, won't translate a campaign into 50+ languages, and won't tell you how any of it performed."
-      - "Bazam does all of that, and does it off a 30-point buyer profile it keeps. In ChatGPT everything you know about that reader lives in the prompt you typed this time and is gone by the next session. Writing the draft is one step of about six."
-      - "If you like working in ChatGPT/Claude, keep them. Bazam runs an MCP server, so you can pull your buyer profiles and brand voice straight into ChatGPT or Claude, draft there, and publish through us."
-
-  - q: "Do I have to fill in every client's buyer profiles manually?"
+      - "Choose an idea and the channels you want. A lesson from a case study can become a LinkedIn post about what happened, a carousel with the steps and a script for a quick demonstration."
+  - q: "Can my client approve posts?"
     a:
-      - "Probably not. Point Bazam at a client's website and it works out their business, their brand and the audiences they are selling to, then hands you the 30-point buyer profiles to check. Tweak to taste, add one it missed, and you're done."
-      - "If you would rather start from scratch, describing an audience in a sentence or two works too. Either way you enhance a profile whenever you learn something new, and every future piece of content picks it up."
-
-  - q: "Will the content read any differently?"
+      - "Yes. Enable approvals and the client can review the work in their portal before it goes live."
+  - q: "Can I draft before a client connects their accounts?"
     a:
-      - "Yes, and the side-by-side above shows you exactly how. The fields that move the output most are the ones go beyond a one-line description: emotional drivers, values and beliefs, and buying behaviour. Fill those in and your content stops being ignorable and starts talking to a person."
-
-  - q: "I already have personas in a doc somewhere."
+      - "Yes. You can develop ideas and write channel drafts first. Connect the accounts when you’re ready to publish."
+  - q: "How does this fit alongside our current tools?"
     a:
-      - "Most agencies do, and those profiles are almost always prose: fine for a slide deck, useless to software. Prose cannot be applied per channel, varied by angle, or picked up by whoever drafts next. Paste what you have into Bazam and it becomes a buyer profile you can generate from."
+      - "Your client’s sources, audience profiles, drafts and calendar stay together in Bazam. If you already work in an MCP-compatible assistant, you can connect it to the project too. See the [tool comparisons](/alternatives/) for more detail."
 
-  - q: "Can Bazam publish, or does it only write?"
-    a:
-      - "It publishes. Facebook, Instagram, TikTok, X, LinkedIn and WordPress, direct, on a schedule you set from a drag-and-drop calendar. One brief becomes a distinct version per platform, with copy, tone and aspect ratio adapted to each. It translates into 50+ languages, and it tracks likes, shares, comments, clicks, impressions, reach, saves and follower growth across every connected channel, rolled up by campaign so you can see which one pulled its weight."
-
-  - q: "How is this different from the other AI writing tools?"
-    a:
-      - "Two things. First, what the AI is told. Other tools give you a text box and one line about your audience, then write everything from it. Bazam holds a detailed 30-point buyer profile for each of your audiences and applies it to every piece, in every format and every language."
-      - "Second, where they stop. They hand you copy. Bazam schedules it, adapts it per platform, publishes it to six channels and your blog, translates it into 50+ languages and reports back on how it did."
-      - "If you're weighing us against something specific, the [head-to-head comparisons](/alternatives/) go through it row by row."
-
-# ---------------------------------------------------------------------------
-# 13. Coming soon
-# ---------------------------------------------------------------------------
-topFeatures:
-  title: "Coming soon"
-  description: "Get in now and you'll be there when these land."
-  list:
-    - title: "The Bazam agent"
-      description: "Skip the wizards. Ask for a campaign, a report, or a month of content in one conversation and the agent runs it against your audiences and your brand."
-    - title: "Audience models that learn"
-      description: "Published results feed straight back into the model. Your best guess turns into a record of what your market responds to."
-    - title: "Proven angles, per audience"
-      description: "Test angles against each audience and promote the winners. Your profiles get smarter with every campaign."
-
-# ---------------------------------------------------------------------------
-# 14. Early access
-# ---------------------------------------------------------------------------
+agencyClosing:
+  title: "What’s already worth sharing in your clients’ work?"
+  description: "Start with a client’s case study, a page from their site or a question their customers keep asking."
 ---

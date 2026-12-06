@@ -1,0 +1,41 @@
+#idea-flow-title { scroll-margin-top: 6rem; }
+.flow-columns { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.flow-source, .flow-queue { margin-inline: clamp(.12rem, 1vw, .65rem); text-align: center; }
+.flow-source { padding: .65rem .2rem; font-size: clamp(.75rem, 2.5vw, 1rem); }
+.flow-demo svg:not(.flow-tracks), .flow-demo img { width: 1.45rem; height: 1.45rem; }
+.flow-source :is(svg, img) { margin: 0 auto .3rem; }
+.flow-ideas { width: fit-content; max-width: 100%; padding: .85rem 1.25rem; }
+.flow-choice { display: flex; align-items: center; gap: .55rem; margin-top: .45rem; font-size: .875rem; }
+.flow-choice { cursor: pointer; }
+.flow-choice input { width: 1.1rem; height: 1.1rem; accent-color: #7e22ce; cursor: pointer; }
+.flow-diagram:has([data-idea="0"]:not(:checked)) [data-draft="0"],
+.flow-diagram:has([data-idea="1"]:not(:checked)) [data-draft="1"],
+.flow-diagram:has([data-idea="2"]:not(:checked)) [data-draft="2"],
+.flow-diagram:has(:checked) .flow-empty { display: none; }
+.flow-diagram:not(:has(:checked)) .flow-route-out .flow-token { display: none; }
+.flow-empty { text-align: center; margin-top: .75rem; }
+.flow-queue h3 { display: flex; align-items: center; justify-content: center; gap: .35rem; margin-bottom: .5rem; font-size: clamp(.75rem, 2vw, 1rem); }
+.flow-draft { padding: .5rem .2rem; margin-top: .28rem; font-size: clamp(.72rem, 1.8vw, .9rem); box-shadow: 0 2px 4px #33135212; }
+.flow-route { position: relative; height: clamp(3.5rem, 7vw, 5rem); }
+.flow-tracks { width: 100%; height: 100%; fill: none; stroke: #ac95c2; stroke-width: 1.5; stroke-dasharray: 3 4; }
+.flow-tracks path { vector-effect: non-scaling-stroke; }
+.flow-token { display: none; position: absolute; z-index: 1; width: 2.6rem; height: 2.1rem; place-content: center; justify-items: center; transform: translate(-50%, -50%); background: white; border: 2px solid #ad79ce; border-radius: .5rem; box-shadow: 0 3px 7px #36194735; }
+.flow-token:nth-of-type(1) { --port: 16.6667%; --delay: 0s; }
+.flow-token:nth-of-type(2) { --port: 50%; --delay: .18s; }
+.flow-token:nth-of-type(3) { --port: 83.3333%; --delay: .36s; }
+.flow-route-out .flow-token { width: 3rem; height: 2.5rem; }
+.flow-token i { width: 1.8rem; height: 2px; margin-top: .2rem; background: #b9a3cc; }
+@media (prefers-reduced-motion: no-preference) {
+  .flow-token { display: grid; animation: flow-gather 5s var(--delay) ease-in-out infinite backwards; }
+  .flow-route-out .flow-token { animation-name: flow-distribute; }
+}
+@keyframes flow-gather {
+  0% { left: var(--port); top: 0; visibility: visible; }
+  32% { left: 50%; top: 100%; visibility: hidden; }
+  100% { left: 50%; top: 100%; visibility: hidden; }
+}
+@keyframes flow-distribute {
+  0%, 45% { left: 50%; top: 0; visibility: hidden; }
+  46% { left: 50%; top: 0; visibility: visible; }
+  84%, 100% { left: var(--port); top: 100%; visibility: hidden; }
+}

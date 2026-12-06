@@ -1,4 +1,4 @@
-const sections = document.querySelectorAll('section');
+const sections = document.querySelectorAll('section:not([data-idea-flow])');
 const minIntersectionPx = 75; // Minimum intersection in pixels
 
 // Create the intersection observer with proper options
