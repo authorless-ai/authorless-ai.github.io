@@ -7,3 +7,5 @@ ananke/
 hugo_stats.json
 /features.md
 static/videos/
+/themes/my-saas/assets/agent-demo/popover.js
+/themes/my-saas/assets/agent-demo/popover.css

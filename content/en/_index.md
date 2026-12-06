@@ -20,7 +20,7 @@ ideaFlow:
   sources:
     - title: "YouTube video"
       icon: youtube
-    - title: "Case study"
+    - title: "Documents"
       icon: folder
     - title: "Web page"
       icon: web
@@ -40,6 +40,53 @@ ideaFlow:
     - title: "TikTok"
       icon: tiktok
       drafts: ["Quick answer script", "Project walkthrough script", "Service demo script"]
+
+agentDemo:
+  title: "Creating posts from a hotel’s wedding brochure..."
+  description: "See how the Bazam agent uses a hotel's wedding brochure to suggest and write posts."
+  frame_title: "Demo of your Bazam agent writing wedding posts for Millbrook Hotel"
+  page_title: "Millbrook Hotel weddings"
+  placeholder: "Scripted demo"
+  replay: "Replay demo"
+  opening: "What would you like to make posts from?"
+  attachment_message: "Our wedding brochure. What would couples want to know before they book?"
+  uploading: "Attaching Millbrook Hotel wedding packages.pdf…"
+  reading: "Reading the wedding package"
+  writing: "Writing posts for couples"
+  result: "Here are your drafts for {channel}."
+  source: "Millbrook Hotel wedding packages.pdf"
+  source_kind: "upload"
+  choose_ideas: "Which ideas would you like to use?"
+  write_these: "Write these"
+  suggestions:
+    - label: "What if it rains on our wedding day?"
+      detail: "The hotel keeps an indoor room ready for every garden wedding."
+    - label: "Can our guests stay the night?"
+      detail: "Guests can book a bedroom at the hotel when they RSVP."
+    - label: "Can we bring our own wedding cake?"
+      detail: "The hotel team will cut and serve it."
+  channels:
+    - name: Facebook
+      request: "Show me the Facebook posts."
+      format: "Post {n}"
+      drafts:
+        - "What if it rains on your wedding day? When you book a garden wedding at Millbrook Hotel, we keep a room ready indoors too. Come and see both when you visit."
+        - "Can your wedding guests stay the night? Yes. We have bedrooms upstairs at Millbrook Hotel. Put our booking details on your invitations so guests can book a room when they RSVP."
+        - "Already know who’s baking your wedding cake? Bring it to Millbrook Hotel on the day. We’ll cut it and serve it to your guests."
+    - name: Instagram
+      request: "Show me the Instagram carousels."
+      format: "Carousel {n}"
+      drafts:
+        - "Slide 1: Here’s where you can get married in our garden. Slide 2: And if it rains? Here’s the room we keep ready for you."
+        - "Slide 1: Where can guests stay after your wedding? Slide 2: Right upstairs. Here’s one of our guest bedrooms. Slide 3: Include the hotel’s booking details with your invitations."
+        - "Slide 1: Can you bring your own wedding cake? Slide 2: Yes. Bring it along on the day and we’ll cut a slice for each guest."
+    - name: TikTok
+      request: "Show me the TikTok scripts."
+      format: "Video script {n}"
+      drafts:
+        - "Start in the garden. “Getting married out here? Come and see where you’ll say your vows if it rains.” Walk inside and show the room set up for the ceremony."
+        - "Start on the dance floor. “Can wedding guests stay here?” Walk upstairs and open a bedroom door. “Yes. The bedrooms are right upstairs. Send your guests our booking details with their invitations.”"
+        - "Show a couple bringing in their wedding cake. “Yes, you can bring your own.” Cut to the hotel team serving the first slices. “We’ll take it from here.”"
 
 sourceCards:
   title: "Where do next month’s ideas come from?"

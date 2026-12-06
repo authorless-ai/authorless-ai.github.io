@@ -1,0 +1,15 @@
+{{ $js := resources.Get "agent-demo/popover.js" }}
+{{ $css := resources.Get "agent-demo/popover.css" }}
+{{ if not (and $js $css) }}{{ errorf "Missing agent demo assets. Run just prepare-agent-demo before Hugo." }}{{ end }}
+{{ $frame := dict "story" . "lang" site.Language.Locale "js" ($js | fingerprint).RelPermalink "css" ($css | fingerprint).RelPermalink }}
+{{ $path := printf "demos/%s/agent-conversation-%s.html" site.Language.Lang (crypto.SHA256 ($frame | jsonify)) }}
+{{ $demo := resources.Get "agent-demo/frame.html" | resources.ExecuteAsTemplate $path $frame | fingerprint }}
+<section id="inside-bazam" class="scroll-mt-20" aria-labelledby="agent-demo-title">
+  <div class="mx-auto grid max-w-screen-xl items-center gap-8 px-4 py-8 md:grid-cols-2 sm:py-16 lg:px-6">
+    <div>
+      <h2 id="agent-demo-title" class="mb-4 text-4xl tracking-tight font-extrabold text-gray-900 dark:text-white">{{ .title }}</h2>
+      <p class="text-gray-500 dark:text-gray-400 sm:text-xl">{{ .description }}</p>
+    </div>
+    <iframe src="{{ $demo.RelPermalink }}" class="mx-auto block h-[34rem] max-h-[85svh] w-full max-w-lg" title="{{ .frame_title }}" loading="lazy" sandbox="allow-scripts"></iframe>
+  </div>
+</section>

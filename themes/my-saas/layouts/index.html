@@ -14,6 +14,7 @@
   {{ with .Params.ideaFlow }}
     {{ partial "index/agency-demo.html" . }}
   {{ end }}
+  {{ with .Params.agentDemo }}{{ partial "index/agent-demo.html" . }}{{ end }}
   {{ with .Params.sourceCards }}
     {{ partial "index/feature-cards.html" . }}
   {{ end }}

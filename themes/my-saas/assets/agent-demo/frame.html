@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="{{ .lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'; base-uri 'none'">
+  <title>{{ .story.frame_title }}</title>
+  <link rel="stylesheet" href="{{ .css }}">
+  <style>
+    html, body { height: 100%; background: transparent; }
+    /* Keep the real pop-over and launcher within the demo at every viewport size. */
+    #agent-box-root aside { inset: .375rem .375rem 4rem; width: auto; max-width: none; height: auto; border-radius: 1rem; box-shadow: 0 2px 5px #1018281a; }
+    #agent-box-root > button { display: inline-flex; right: .5rem; bottom: .375rem; height: 3rem; width: 3rem; }
+  </style>
+</head>
+<body>
+  <div id="agent-box-root"></div>
+  <script id="demo-script" type="application/json">{{ .story | jsonify | safeJS }}</script>
+  <script defer src="{{ .js }}"></script>
+  <noscript>{{ .story.description }}</noscript>
+</body>
+</html>
