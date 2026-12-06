@@ -12,6 +12,14 @@
     /* Keep the real pop-over and launcher within the demo at every viewport size. */
     #agent-box-root aside { inset: .375rem .375rem 4rem; width: auto; max-width: none; height: auto; border-radius: 1rem; box-shadow: 0 2px 5px #1018281a; }
     #agent-box-root > button { display: inline-flex; right: .5rem; bottom: .375rem; height: 3rem; width: 3rem; }
+    [data-demo-cursor] { position: absolute; top: 0; left: 0; z-index: 1; pointer-events: none; transition: transform 650ms ease-in-out; }
+    [data-demo-cursor] svg { filter: drop-shadow(0 1px 2px #10182866); transform-origin: top left; }
+    [data-demo-cursor].clicking svg { animation: cursor-press 300ms ease-out; }
+    fieldset:disabled + [data-demo-cursor] { visibility: hidden; transition: visibility 0s 400ms; }
+    [data-demo-cursor].clicking::before { content: ""; position: absolute; inset: -10px auto auto -10px; width: 20px; height: 20px; border: 2px solid var(--color-primary-600, #2563eb); border-radius: 50%; animation: click-ring 400ms ease-out forwards; }
+    @keyframes cursor-press { 45% { transform: scale(.8); } }
+    @keyframes click-ring { from { transform: scale(.4); } to { transform: scale(1.5); opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { [data-demo-cursor] { display: none; } }
   </style>
 </head>
 <body>

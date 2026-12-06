@@ -42,8 +42,8 @@ ideaFlow:
       drafts: ["Quick answer script", "Project walkthrough script", "Service demo script"]
 
 agentDemo:
-  title: "Creating posts from a hotel’s wedding brochure..."
-  description: "See how the Bazam agent uses a hotel's wedding brochure to suggest and write posts."
+  title: "E.g. Create posts from a company brochure..."
+  description: "See how the Bazam agent uses a hotel's wedding brochure to suggest and write posts for multiple social media sites."
   frame_title: "Demo of your Bazam agent writing wedding posts for Millbrook Hotel"
   page_title: "Millbrook Hotel weddings"
   placeholder: "Scripted demo"
